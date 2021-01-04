@@ -1,5 +1,6 @@
 Welcome to the Personal-Knowledge-Lib wiki!
 
+= Technical Information 
 
 
 {|class="wikitable"
@@ -45,3 +46,5 @@ Welcome to the Personal-Knowledge-Lib wiki!
 |Modern Robotics: Mechanics, Planning, and Control || This repository contains the code library accompanying Modern Robotics: Mechanics, Planning, and Control  || https://github.com/NxRLab/ModernRobotics
 |-
 |}
+
+= Management Information
