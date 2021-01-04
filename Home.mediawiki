@@ -1,6 +1,6 @@
 Welcome to the Personal-Knowledge-Lib wiki!
 
-= Technical Information 
+= Technical Information =
 
 
 {|class="wikitable"
@@ -47,4 +47,4 @@ Welcome to the Personal-Knowledge-Lib wiki!
 |-
 |}
 
-= Management Information
+= Management Information =
