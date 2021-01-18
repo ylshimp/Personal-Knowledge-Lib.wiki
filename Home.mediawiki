@@ -2,7 +2,8 @@ Welcome to the Personal-Knowledge-Lib wiki!
 
 = Technical Information =
 
-
+== Robot Standards ==
+list will be added later
 == Open Sources ==
 === Robotics Open Sources ===
 {|class="wikitable"
