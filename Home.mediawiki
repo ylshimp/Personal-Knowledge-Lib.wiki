@@ -9,3 +9,5 @@ list will be added later
 <br>[[Personal Blogs]]
 = Management Information =
 
+[[test|https://www.google.com/?gws_rd=ssl]]
+
