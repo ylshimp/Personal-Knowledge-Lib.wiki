@@ -6,6 +6,6 @@ Welcome to the Personal-Knowledge-Lib wiki!
 list will be added later
 == Open Sources ==
 Robotics Open Sources: https://github.com/ylshimp/Personal-Knowledge-Lib/wiki/Robotics-Open-Sources
-Personal Blogs:
+<br>Personal Blogs:
 = Management Information =
 
