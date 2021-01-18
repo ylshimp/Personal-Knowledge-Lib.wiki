@@ -1,0 +1,20 @@
+=== Robotics Open Sources ===
+{|class="wikitable"
+|+Sources
+!Source name!!introduction!!Link
+|-
+|DLR open source software|| *DLR CalDe and DLR CalLab - Camera Calibration Software <br> *RAFCON: visual state machine programming <br>*Augmented Autoencoders  || https://www.dlr.de/rm/en/desktopdefault.aspx/tabid-11848/
+|-
+|-
+|RTDE || A C++ interface for controlling and receiving data from a UR robot using the Real-Time Data Exchange (RTDE) interface of the robot. The interface can also by used with python, through the provided python bindings. || https://gitlab.com/sdurobotics/ur_rtde
+|-
+|-
+|petercorke/robotics-toolbox-matlab || Robotics Toolbox for MATLAB® ，the best matlab robotic toolbox|| https://github.com/petercorke/robotics-toolbox-matlab
+|-
+|-
+|SYOMRO || SYOMRO is a software package for SYmbolic MOdeling of RObots.  || https://github.com/symoro/symoro
+|-
+|-
+|ARTE || ARTE is a Matlab toolbox focused on robotic manipulators, both serial and parallel mechanisms are included.  || http://arvc.umh.es/arte/index_en.html#introduction
+|-
+|}
