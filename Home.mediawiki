@@ -28,4 +28,3 @@ list will be added later
 
 = Management Information =
 
-{{link test|https://github.com/ylshimp/Personal-Knowledge-Lib/wiki/test}}
