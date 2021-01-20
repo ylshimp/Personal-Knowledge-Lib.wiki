@@ -5,10 +5,11 @@ Eyes for Greatness, Hands on Details.
 
 == Open Sources ==
 ===[[Robotics Open Sources]]===
+===[[Machine Learning Open Sources]]===
 ===[[Personal Blogs]]===
 
 == Robot Standards ==
-list will be added later
+The list will be added later
 = Management Knowledge =
 
 ==[[Management Tools]]==
