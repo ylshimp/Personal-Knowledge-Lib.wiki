@@ -1,13 +1,14 @@
 Eyes for Greatness, Hands on Details.
 
-= Technical Information =
+= Technical Knowledge =
 
 == Robot Standards ==
 list will be added later
 == Open Sources ==
 [[Robotics Open Sources]]
 <br>[[Personal Blogs]]
-= Management Information =
+= Management Knowledge =
 
+[[Ideas]]
 [[external link|https://www.google.com/?gws_rd=ssl]]
 
