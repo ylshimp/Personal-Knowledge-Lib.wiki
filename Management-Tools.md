@@ -1,2 +1,3 @@
-Enterprise Architect
-<br>[[Enterprise Architect |https://www.sparxsystems.de/]]
+[[Enterprise Architect |https://www.sparxsystems.de/]]:
+<br>"Enterprise Architect (EA) is a reliable, feature-rich, flexible and comprehensive modeling tool for UML, SysML, BPMN and many other technologies. An unbeatable competitive advantage for your system development, project management and company analysis. A customizable modeling platform with many technologies - at a reasonable one Price." 
+<br>Enterprise Architect是一款非常优秀的CASE工具！它既可以作为软件工程中的架构设计、UML设计（画各种类图、用例图、序列图等等）、也可以进行DDD（领域驱动设计），还可以进行项目管理，项目工作量评估
