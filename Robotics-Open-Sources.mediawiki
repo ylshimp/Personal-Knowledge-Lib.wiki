@@ -17,4 +17,7 @@
 |-
 |ARTE || ARTE is a Matlab toolbox focused on robotic manipulators, both serial and parallel mechanisms are included.  || http://arvc.umh.es/arte/index_en.html#introduction
 |-
+|-
+|Drake|| Drake (“dragon” in Middle English) a C++ toolbox started by the Robot Locomotion Group at the MIT Computer Science and Artificial Intelligence Lab (CSAIL).  || https://github.com/ropensci/drake
+|-
 |}
