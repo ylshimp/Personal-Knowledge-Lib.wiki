@@ -4,7 +4,7 @@
 <br>案例：
 <br>* [[从零开始的C++包管理器CONAN上手指南|http://chu-studio.com/posts/2019/%E4%BB%8E%E9%9B%B6%E5%BC%80%E5%A7%8B%E7%9A%84C++%E5%8C%85%E7%AE%A1%E7%90%86%E5%99%A8CONAN%E4%B8%8A%E6%89%8B%E6%8C%87%E5%8D%97]]
 <br>* [[one year usage summary of conan|https://zhongpan.tech/2020/01/11/022-one-year-usage-summary-of-conan/]]
-3.任务发布可以用在线项目管理软件：
+3. 任务发布可以用在线项目管理软件：
 <br>* 如asana（好像是20个账户，一年1000多欧元）, Wrike，Worktile等；任务发布的时候用文档描述清楚验收标准，要有文档； office365也不错的，功能齐全，估计价格比较贵一些。
 <br>* Project软件可以用免费开源版本：projectLIBRE
 4.初创团队内部管理/沟通和知识体系搭建的主页可以使用WIKI，比用文件夹的可视性要好很多。
