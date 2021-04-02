@@ -24,6 +24,6 @@
 |[http://docs.ros.org/en/kinetic/api/moveit_tutorials/html/doc/ikfast/ikfast_tutorial.html IKfast]|| IKFast, the Robot Kinematics Compiler, is a powerful inverse kinematics solver provided within Rosen Diankov’s OpenRAVE motion planning software.  
 |-
 |-
-|DDS|| RTI Admin Console: GUI to show current Publishers, Subscribers, Topics, Data, Graphs, QoS Issues, … <br> [https://github.com/rticommunity RTI] <br> [https://www.rti.com/gettingstarted/adminconsole RTIadminconsole]
+|DDS|| RTI Admin Console: GUI to show current Publishers, Subscribers, Topics, Data, Graphs, QoS Issues, … <br> [https://github.com/rticommunity RTI] <br> [https://www.rti.com/gettingstarted/adminconsole RTIadminconsole] <br> [https://www.youtube.com/watch?v=kDzNfJz1XvU RTI Connext DDS Pro Data Visualization Overview]
 |-
 |}
