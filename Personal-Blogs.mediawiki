@@ -2,7 +2,7 @@
 
 {|class="wikitable"
 |+Sources
-!Source name!!introduction
+!Source name!!Introduction
 |-
 |[https://lilianweng.github.io/lil-log/ lilianweng's machine learning blog]!!nlp,language-model, reinforcement learning
 |-
