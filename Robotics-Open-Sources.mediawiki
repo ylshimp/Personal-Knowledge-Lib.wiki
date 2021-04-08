@@ -26,4 +26,7 @@
 |-
 |[https://www.omg.org/spec/DDS DDS]|| RTI Admin Console: GUI to show current Publishers, Subscribers, Topics, Data, Graphs, QoS Issues, … <br> [https://github.com/rticommunity RTI] <br> [https://www.rti.com/gettingstarted/adminconsole RTIadminconsole] <br> [https://www.youtube.com/watch?v=kDzNfJz1XvU RTI Connext DDS Pro Data Visualization Overview]
 |-
+|-
+|[https://pointclouds.org/ Point Cloud Library (PCL)] || The Point Cloud Library (PCL) is a standalone, large scale, open project for 2D/3D image and point cloud processing. PCL is released under the terms of the BSD license, and thus free for commercial and research use.
+|-
 |}
