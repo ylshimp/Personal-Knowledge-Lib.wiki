@@ -9,4 +9,7 @@ Machine Learning Open Sources
 |-
 |[https://pybullet.org/wordpress/ PYBULLET]||Physics simulation for games, visual effects, robotics and reinforcement learning.
 |-
+|-
+|[http://gazebosim.org/ Gazebo]||Gazebo offers the ability to accurately and efficiently simulate populations of robots in complex indoor and outdoor environments. At your fingertips is a robust physics engine, high-quality graphics, and convenient programmatic and graphical interfaces. Best of all, Gazebo is free with a vibrant community.
+|-
 |}
