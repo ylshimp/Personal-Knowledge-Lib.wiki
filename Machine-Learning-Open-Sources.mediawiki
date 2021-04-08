@@ -6,4 +6,7 @@ Machine Learning Open Sources
 |-
 |[https://pytorch.org/ PyTorch]||PyTorch is an optimized tensor library for deep learning using GPUs and CPUs. An open source machine learning framework that accelerates the path from research prototyping to production deployment. <br> [https://github.com/DLR-RM/stable-baselines3 Stable Baselines3] Stable Baselines3 (SB3) is a set of reliable implementations of reinforcement learning algorithms in PyTorch. It is the next major version of Stable Baselines.
 |-
+|-
+|[https://pybullet.org/wordpress/ PYBULLET]||Physics simulation for games, visual effects, robotics and reinforcement learning.
+|-
 |}
