@@ -46,4 +46,8 @@
 |-
 |[https://conan.io/ conan]||Conan, the C/C++ Package Manager, The open source, decentralized and multi-platform package, manager to create and share all your native binaries. <br> [https://docs.conan.io/en/latest/getting_started.html, Getting Started]
 |-
+|[https://www.djangoproject.com/ django]||Django is a high-level Python Web framework that encourages rapid development and clean, pragmatic design.
+|-
+
+
 |}
