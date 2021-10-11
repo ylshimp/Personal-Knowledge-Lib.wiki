@@ -1,3 +1,5 @@
+=《史记·项羽本纪》的“籍曰：'书足以记名姓而已。剑一人敌，不足学，学万人敌。=
+
 1. 代码和文档版本管理可以用github/gitlab , 同时为了安全考虑，可以自己配置创建在私有服务器的git仓库。
 <br>* 推荐一个GIT管理代码的思路供参考：[[A successful git branching model|https://nvie.com/posts/a-successful-git-branching-model/]]
 2. 团队C++代码包的管理可以用Conan, 搭建artifactory私有仓库。
