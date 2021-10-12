@@ -5,7 +5,7 @@
 Monday 10:30AM-12:00AM. (Person in charge/Organizer: Yunlei Shi)
 *Step 1: Weekly meeting for quick update the current tasks, 30 mins(10:30 AM-11:00 AM):
 **Teamlead update weekly news in 5 min
-**We use PLANNER to follow/update the tasks, Please find the link here:([]), for task assignment, need to use template: [[]]
+**We use PLANNER to follow/update the tasks, Please find the link here:([link]), for task assignment, need to use template: [[template]]
 *Step 2: Group detail meetings, 60 mins(11:00 AM-12:00 AM):
 **After the meeting, we meet in groups where we define the details of each task. The team leader is on hold and we can contact him if needed. 
 **The details of the tasks need to be written down in the planning system on SharePoint.
