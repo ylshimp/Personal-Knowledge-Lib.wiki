@@ -1,1 +1,1 @@
-Welcome to the Personal-Knowledge-Lib wiki!
+Welcome to the [[Home Page Knowledge Lib]] wiki!
