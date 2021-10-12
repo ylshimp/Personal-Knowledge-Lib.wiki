@@ -6,7 +6,8 @@ Eyes for Greatness, Hands on Details.
 == Open Sources ==
 ===[[Robotics Open Sources]]===
 ===[[Machine Learning Open Sources]]===
-===[[Personal Blogs]]===
+
+==[[Personal Blogs]]==
 
 == Robot Standards ==
 The list will be added later
