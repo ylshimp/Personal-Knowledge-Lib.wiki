@@ -1,0 +1,56 @@
+=== Robotics Open Sources ===
+{|class="wikitable"
+|+Sources
+!Source name!!introduction
+|-
+|[https://www.dlr.de/rm/en/desktopdefault.aspx/tabid-11848/ Camera Calibration Software] <br>DLR open source software || DLR CalDe and DLR CalLab - Camera Calibration Software <br> *RAFCON: visual state machine programming <br>*Augmented Autoencoders 
+|-
+|-
+|[https://gitlab.com/sdurobotics/ur_rtde RTDE] || A C++ interface for controlling and receiving data from a UR robot using the Real-Time Data Exchange (RTDE) interface of the robot. The interface can also by used with python, through the provided python bindings.  
+|-
+|-
+|petercorke/[https://github.com/petercorke/robotics-toolbox-matlab robotics-toolbox-matlab] || Robotics Toolbox for MATLAB® ，the best matlab robotic toolbox
+|-
+|-
+|[https://github.com/symoro/symoro SYOMRO] || SYOMRO is a software package for SYmbolic MOdeling of RObots. 
+|-
+|-
+|[http://arvc.umh.es/arte/index_en.html#introduction ARTE] || ARTE is a Matlab toolbox focused on robotic manipulators, both serial and parallel mechanisms are included.  
+|-
+|-
+|[https://github.com/ropensci/drake Drake]|| Drake (“dragon” in Middle English) a C++ toolbox started by the Robot Locomotion Group at the MIT Computer Science and Artificial Intelligence Lab (CSAIL). 
+|-
+|-
+|[http://docs.ros.org/en/kinetic/api/moveit_tutorials/html/doc/ikfast/ikfast_tutorial.html IKfast]|| IKFast, the Robot Kinematics Compiler, is a powerful inverse kinematics solver provided within Rosen Diankov’s OpenRAVE motion planning software.  
+|-
+|-
+|[https://www.omg.org/spec/DDS DDS]|| RTI Admin Console: GUI to show current Publishers, Subscribers, Topics, Data, Graphs, QoS Issues, … <br> [https://github.com/rticommunity RTI] <br> [https://www.rti.com/gettingstarted/adminconsole RTIadminconsole] <br> [https://www.youtube.com/watch?v=kDzNfJz1XvU RTI Connext DDS Pro Data Visualization Overview]
+|-
+|-
+|[https://pointclouds.org/ Point Cloud Library (PCL)] || The Point Cloud Library (PCL) is a standalone, large scale, open project for 2D/3D image and point cloud processing. PCL is released under the terms of the BSD license, and thus free for commercial and research use.
+|-
+|-
+|[https://libmodbus.org/ libmodbus] ||libmodbus is a free software library to send/receive data according to the Modbus protocol. This library is written in C and supports RTU (serial) and TCP (Ethernet) communications. [https://github.com/stephane/libmodbus]
+|-
+|-
+|[https://docs.orocos.org/# orocos]||Open Robot Control Software (Orocos); Orocos is a portable C++ libraries for advanced machine and robot control. Over the years, Orocos has become a large project of middleware and tooling for development of robotics software. The main parts of this project are the Real Time Toolchain (RTT) and the Orocos Component Library (OCL).
+|-
+|-
+|[https://www.etherlab.org/en/index.php EtherLab]||An Open Source Toolkit for rapid real time code generation under Linux® using Simulink/RTW® - and EtherCAT®-Technology.
+|-
+|}
+
+
+=== Software Open Sources ===
+
+{|class="wikitable"
+|+Sources
+!Source name!!introduction
+|-
+|[https://conan.io/ conan]||Conan, the C/C++ Package Manager, The open source, decentralized and multi-platform package, manager to create and share all your native binaries. <br> [https://docs.conan.io/en/latest/getting_started.html, Getting Started]
+|-
+|[https://www.djangoproject.com/ django]||Django is a high-level Python Web framework that encourages rapid development and clean, pragmatic design.
+|-
+
+
+|}
