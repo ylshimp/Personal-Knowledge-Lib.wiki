@@ -51,6 +51,14 @@
 |-
 |[https://www.djangoproject.com/ django]||Django is a high-level Python Web framework that encourages rapid development and clean, pragmatic design.
 |-
+|}
 
+=== Hardware Open Sources ===
 
+{|class="wikitable"
+|+Sources
+!Source name!!introduction
+|-
+|[https://odriverobotics.com/]||odrive, This project is all about accurately driving brushless motors, for cheap. The aim is to make it possible to use inexpensive brushless motors in high performance robotics projects
+|-
 |}
