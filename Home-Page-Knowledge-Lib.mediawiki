@@ -10,7 +10,7 @@ Eyes for Greatness, Hands on Details.
 ==[[Personal Blogs]]==
 
 == Robot Standards ==
-The list will be added later
+[[UR robot safety]]
 = Management Knowledge =
 
 ==[[Company Management]]==
