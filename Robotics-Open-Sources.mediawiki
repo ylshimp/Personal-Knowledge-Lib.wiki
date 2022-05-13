@@ -58,7 +58,7 @@ https://github.com/rdiankov/openrave , https://github.com/crigroup/openrave-inst
 |[https://pointclouds.org/ Point Cloud Library (PCL)] || The Point Cloud Library (PCL) is a standalone, large scale, open project for 2D/3D image and point cloud processing. PCL is released under the terms of the BSD license, and thus free for commercial and research use.
 |-
 |-
-|[https://developers.google.com/blockly/ A JavaScript library for building visual programming editors.] || Blockly is a library that adds a visual code editor to web and mobile apps. The Blockly editor uses interlocking, graphical blocks to represent code concepts like variables, logical expressions, loops, and more. It allows users to apply programming principles without having to worry about syntax or the intimidation of a blinking cursor on the command line.
+|[https://developers.google.com/blockly/ Blockly ] || Blockly is a library that adds a visual code editor to web and mobile apps. The Blockly editor uses interlocking, graphical blocks to represent code concepts like variables, logical expressions, loops, and more. It allows users to apply programming principles without having to worry about syntax or the intimidation of a blinking cursor on the command line.
 |-
 |}
 
