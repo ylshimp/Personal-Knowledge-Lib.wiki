@@ -32,6 +32,10 @@
 |-
 |[https://unity.com/solutions/automotive-transportation-manufacturing/robotics Unity Robotics Hub]||Simulation plays an important role in robotics development, and we’re here to ensure that roboticists can use Unity for these simulations. We're starting off with a set of tools to make it easier to use Unity with existing ROS-based workflows. Try out some of our samples below to get started quickly.
 |-
+|-
+|[http://openrave.org/OpenRAVE]||OpenRAVE provides an environment for testing, developing, and deploying motion planning algorithms in real-world robotics applications. The main focus is on simulation and analysis of kinematic and geometric information related to motion planning. OpenRAVE's stand-alone nature allows is to be easily integrated into existing robotics systems.It provides many command line tools to work with robots and planners, and the run-time core is small enough to be used inside controllers and bigger frameworks. An important target application is industrial robotics automation.
+https://github.com/rdiankov/openrave , https://github.com/crigroup/openrave-installation .
+|-
 |}
 
 === Software Open Sources ===
