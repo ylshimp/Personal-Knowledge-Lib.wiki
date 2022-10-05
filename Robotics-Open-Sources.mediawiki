@@ -24,6 +24,9 @@
 |[http://docs.ros.org/en/kinetic/api/moveit_tutorials/html/doc/ikfast/ikfast_tutorial.html IKfast]|| IKFast, the Robot Kinematics Compiler, is a powerful inverse kinematics solver provided within Rosen Diankov’s OpenRAVE motion planning software.  
 |-
 |-
+|[https://github.com/stack-of-tasks/pinocchio Pinocchio]|| Pinocchio, Pinocchio instantiates the state-of-the-art Rigid Body Algorithms for poly-articulated systems based on revisited Roy Featherstone's algorithms.  
+|-
+|-
 |[https://docs.orocos.org/# orocos]||Open Robot Control Software (Orocos); Orocos is a portable C++ libraries for advanced machine and robot control. Over the years, Orocos has become a large project of middleware and tooling for development of robotics software. The main parts of this project are the Real Time Toolchain (RTT) and the Orocos Component Library (OCL).
 |-
 |-
